@@ -5,15 +5,10 @@ export default defineAppConfig({
     app: 'blog' as 'blog' | 'notes',
     // ナビに Notes を出す。ノート用アプリの公開時に、取り込む側の app.config.ts で true にする
     showNotes: false,
+    // フッターの「Built with」に続ける文。アプリごとに使っている技術を書く
+    builtWith: 'Nuxt 4 / Nuxt UI',
   },
   ui: {
-    // カスタムカラーテーマの適用（Nuxt UI 公式ルート）。
-    // スケール定義は assets/css/initialize.css の @theme、シェード調整は main.css
-    colors: {
-      primary: 'orange',
-      secondary: 'orange',
-      neutral: 'flexoki-base',
-    },
     icons: {
       light: 'i-ph-sun-bold',
       dark: 'i-ph-moon-bold',

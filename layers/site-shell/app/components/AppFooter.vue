@@ -4,6 +4,10 @@ const connectLinks = [
   { icon: 'ri:bluesky-fill', label: '@ryuhei373.dev', url: 'https://bsky.app/profile/ryuhei373.dev' },
   { icon: 'ri:twitter-x-fill', label: '@373_3', url: 'https://x.com/373_3' },
 ];
+
+// 使っている技術はアプリごとに違うため、取り込む側の app.config.ts（siteShell.builtWith）から受け取る
+const appConfig = useAppConfig();
+const builtWith = computed(() => appConfig.siteShell.builtWith);
 </script>
 
 <template>
@@ -59,7 +63,7 @@ const connectLinks = [
             Colophon
           </h2>
           <ul class="list-none p-0 m-0 space-y-2 text-sm text-muted">
-            <li>Built with Nuxt 4 / Nuxt UI / Nuxt Content</li>
+            <li>Built with {{ builtWith }}</li>
             <li>Hosted on Cloudflare Workers</li>
             <li>
               Themed with

@@ -13,11 +13,9 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: {
-        lang: 'ja',
         prefix: 'og: https://ogp.me/ns#',
       },
     },
-    pageTransition: { name: 'page', mode: 'out-in' },
   },
 
   site: {

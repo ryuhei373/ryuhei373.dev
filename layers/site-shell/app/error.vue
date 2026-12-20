@@ -14,13 +14,20 @@ const message = computed(() => {
   return props.error.statusMessage || '予期せぬエラーが発生しました。';
 });
 
-const handleError = () => clearError({ redirect: '/' });
+// 「トップに戻る」はサイトのトップ（/）へ行く。トップページが別のアプリにあるとき（ノート用アプリ）は、
+// clearError の redirect に / を渡すと baseURL が付くため、ページ全体を読み込んで移動する
+const { homeLink } = useSiteNav();
+const handleError = () => {
+  if (homeLink.value.external) {
+    return navigateTo(homeLink.value.to, { external: true });
+  }
+  return clearError({ redirect: homeLink.value.to });
+};
 </script>
 
 <template>
   <UApp>
-    <AppHeader />
-    <UContainer>
+    <SiteShell>
       <div class="max-w-2xl mx-auto py-16">
         <h1 class="text-[clamp(3rem,2rem+5vw,5rem)] leading-none font-bold text-highlighted tabular-nums">
           {{ error.statusCode }}
@@ -38,7 +45,6 @@ const handleError = () => clearError({ redirect: '/' });
           </UButton>
         </div>
       </div>
-    </UContainer>
-    <AppFooter />
+    </SiteShell>
   </UApp>
 </template>

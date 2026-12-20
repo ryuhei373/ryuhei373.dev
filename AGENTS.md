@@ -42,8 +42,8 @@ ryuhei373.dev — 個人ブログ。Nuxt 4 で静的生成し、Cloudflare Worke
 
 agents がコードから推測しにくい部分のみ。
 
-- **flexoki カラースキーム**（[stephango.com/flexoki](https://stephango.com/flexoki)）— Tailwind の任意カラーを直接使わず、`layers/site-shell/app/app.config.ts` で Nuxt UI の `slots` 経由でテーマを上書き
-- **サイトの外枠は `layers/site-shell`** — テーマ・ヘッダー・フッター・ナビは、`/notes` 以下を配信する別アプリ（notes-ryuhei373-dev）と共有するため Layer に置いている。ナビのリンクはアプリをまたぐかどうかで出し方が変わる（同 Layer の README.md）
+- **flexoki カラースキーム**（[stephango.com/flexoki](https://stephango.com/flexoki)）— Tailwind の任意カラーを直接使わず、Nuxt UI の色（`ui.colors` と `--ui-*` の変数）経由で使う。テーマ自体は別リポジトリの [nuxt-layer-flexoki](https://github.com/ryuhei373/nuxt-layer-flexoki)（package.json の依存）にあり、`layers/site-shell` が取り込む
+- **サイトの見た目と外枠は `layers/site-shell`** — 文字・本文幅・部品の上書き・ヘッダー・フッター・ナビ・エラーページ・ページ遷移は、`/notes` 以下を配信する別アプリ（notes-ryuhei373-dev）と共有するため Layer に置いている。何をどこに置くか（Flexoki のテーマ / この Layer / 各アプリ）の分け方と、ナビのリンクの出し分けは同 Layer の README.md
 - **末尾スラッシュ問題** — 過去に踏んでいる。URL 生成・リンク先では trailing slash の有無に注意
 - **Nuxt Content カスタムコンポーネント** は `app/components/content/` 配下に配置
 - **OG 画像** は `@takumi-rs/core` でランタイム生成（`ogImage.zeroRuntime: true`）

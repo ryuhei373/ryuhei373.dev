@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
-@import "./initialize.css";
+@import "#layers/flexoki/app/assets/css/palette.css";
 
 :root {
   font-family:
@@ -12,67 +12,6 @@
 
   /* Nuxt UI variables - must be in :root to override @nuxt/ui defaults */
   --ui-container: var(--container-3xl);
-
-  /*
-   * Flexoki 公式の light/dark セマンティックマッピングに合わせて
-   * Nuxt UI デフォルトのシェード選択を上書きする。
-   * neutral スケールの実体は app.config.ts の ui.colors.neutral（flexoki-base）。
-   * 150/850 は Tailwind 標準外のシェードのため --ui-color-neutral-* が
-   * 生成されず、flexoki-base を直接参照する。
-   */
-  --ui-bg: light-dark(var(--color-paper), var(--color-black));
-  --ui-bg-muted: light-dark(
-    var(--ui-color-neutral-50),
-    var(--ui-color-neutral-950)
-  );
-  --ui-bg-elevated: light-dark(
-    var(--ui-color-neutral-100),
-    var(--ui-color-neutral-900)
-  );
-  --ui-bg-accented: light-dark(
-    var(--color-flexoki-base-150),
-    var(--color-flexoki-base-850)
-  );
-  --ui-bg-inverted: light-dark(var(--color-black), var(--color-paper));
-
-  --ui-text: light-dark(var(--color-black), var(--ui-color-neutral-200));
-  --ui-text-highlighted: light-dark(var(--color-black), var(--color-paper));
-  --ui-text-toned: light-dark(
-    var(--ui-color-neutral-600),
-    var(--ui-color-neutral-500)
-  );
-  --ui-text-muted: light-dark(
-    var(--ui-color-neutral-600),
-    var(--ui-color-neutral-500)
-  );
-  --ui-text-dimmed: light-dark(
-    var(--ui-color-neutral-300),
-    var(--ui-color-neutral-700)
-  );
-  --ui-text-inverted: light-dark(var(--color-paper), var(--color-black));
-
-  --ui-border: light-dark(
-    var(--color-flexoki-base-150),
-    var(--color-flexoki-base-850)
-  );
-  --ui-border-muted: light-dark(
-    var(--ui-color-neutral-100),
-    var(--ui-color-neutral-900)
-  );
-  --ui-border-accented: light-dark(
-    var(--ui-color-neutral-200),
-    var(--ui-color-neutral-800)
-  );
-  --ui-border-inverted: light-dark(var(--color-black), var(--color-paper));
-
-  --ui-primary: light-dark(
-    var(--ui-color-primary-600),
-    var(--ui-color-primary-400)
-  );
-  --ui-secondary: light-dark(
-    var(--ui-color-secondary-400),
-    var(--ui-color-secondary-600)
-  );
 }
 
 * {
