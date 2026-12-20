@@ -42,7 +42,8 @@ ryuhei373.dev — 個人ブログ。Nuxt 4 で静的生成し、Cloudflare Worke
 
 agents がコードから推測しにくい部分のみ。
 
-- **flexoki カラースキーム**（[stephango.com/flexoki](https://stephango.com/flexoki)）— Tailwind の任意カラーを直接使わず、`app.config.ts` で Nuxt UI の `slots` 経由でテーマを上書き
+- **flexoki カラースキーム**（[stephango.com/flexoki](https://stephango.com/flexoki)）— Tailwind の任意カラーを直接使わず、`layers/site-shell/app/app.config.ts` で Nuxt UI の `slots` 経由でテーマを上書き
+- **サイトの外枠は `layers/site-shell`** — テーマ・ヘッダー・フッター・ナビは、`/notes` 以下を配信する別アプリ（notes-ryuhei373-dev）と共有するため Layer に置いている。ナビのリンクはアプリをまたぐかどうかで出し方が変わる（同 Layer の README.md）
 - **末尾スラッシュ問題** — 過去に踏んでいる。URL 生成・リンク先では trailing slash の有無に注意
 - **Nuxt Content カスタムコンポーネント** は `app/components/content/` 配下に配置
 - **OG 画像** は `@takumi-rs/core` でランタイム生成（`ogImage.zeroRuntime: true`）

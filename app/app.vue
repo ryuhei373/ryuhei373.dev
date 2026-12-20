@@ -21,11 +21,8 @@ useHead({
 
 <template>
   <UApp>
-    <AppHeader />
-    <AppMobileNav />
-    <UContainer as="main">
+    <SiteShell>
       <NuxtPage />
-    </UContainer>
-    <AppFooter />
+    </SiteShell>
   </UApp>
 </template>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { navItems, navUi } from '~/data/nav';
+const { items: navItems, ui: navUi } = useSiteNav();
 </script>
 
 <template>
