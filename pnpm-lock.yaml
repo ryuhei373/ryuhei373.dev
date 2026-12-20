@@ -215,6 +215,9 @@ importers:
       nuxt:
         specifier: ^4.5.2
         version: 4.5.2(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7(supports-color@10.2.2)))(@oxc-project/types@0.152.0)(@types/node@26.6.4)(@vue/compiler-sfc@3.5.43)(better-sqlite3@13.0.3)(cac@7.0.0)(db0@0.3.4(better-sqlite3@13.0.3))(esbuild@0.28.2)(eslint@10.12.0(jiti@2.7.0)(supports-color@10.2.2))(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(magicast@0.5.5)(optionator@0.9.4)(oxc-parser@0.151.0)(rolldown@1.2.12)(rollup-plugin-visualizer@7.1.1(rolldown@1.2.12)(rollup@4.64.0))(rollup@4.64.0)(srvx@0.11.22)(supports-color@10.2.2)(terser@5.51.2)(typescript@5.9.3)(vite@7.3.6(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(yaml@2.9.1))(yaml@2.9.1)
+      nuxt-layer-flexoki:
+        specifier: github:ryuhei373/nuxt-layer-flexoki#v0.2.4
+        version: https://codeload.github.com/ryuhei373/nuxt-layer-flexoki/tar.gz/a38defb6de789036e0207ab2ef5bb97e89fa1684(@nuxt/ui@4.11.3(d4f184217457de094d7573072288ba3c))
       textlint:
         specifier: ^15.8.0
         version: 15.8.0(supports-color@10.2.2)
@@ -6280,6 +6283,12 @@ packages:
   nuxt-component-meta@0.18.0:
     resolution: {integrity: sha512-Lo++ctinehNtQvU1SdYdIfYvhUqFtP5nOQsMvbrpFYh53TqwoS97BrS/tjWQe68cfXQaerzhKPFY1Xb1EH4mJg==}
     hasBin: true
+
+  nuxt-layer-flexoki@https://codeload.github.com/ryuhei373/nuxt-layer-flexoki/tar.gz/a38defb6de789036e0207ab2ef5bb97e89fa1684:
+    resolution: {gitHosted: true, integrity: sha512-cImEUHLBry6KufVVjWa4yjc/hwOzJK4yzKxTIlf6PcE1AqyQnfdSMeHZukijrRtYN/1OdXR1m+32WWL1bDFY5A==, tarball: https://codeload.github.com/ryuhei373/nuxt-layer-flexoki/tar.gz/a38defb6de789036e0207ab2ef5bb97e89fa1684}
+    version: 0.2.4
+    peerDependencies:
+      '@nuxt/ui': ^4.0.0
 
   nuxt-link-checker@5.3.0:
     resolution: {integrity: sha512-TIwN5LM85hwGI/kTHX3jcF/De+ae2DjmVs20KyyEQ6igBGNDQEnkBwMN+Eo+neK6Ihrffpm6DmjAc5UYthpwAg==}
@@ -15741,6 +15750,10 @@ snapshots:
       - '@oxc-project/types'
       - magicast
       - rolldown
+
+  nuxt-layer-flexoki@https://codeload.github.com/ryuhei373/nuxt-layer-flexoki/tar.gz/a38defb6de789036e0207ab2ef5bb97e89fa1684(@nuxt/ui@4.11.3(d4f184217457de094d7573072288ba3c)):
+    dependencies:
+      '@nuxt/ui': 4.11.3(d4f184217457de094d7573072288ba3c)
 
   nuxt-link-checker@5.3.0(270fdccf5980e498ce9c9b89a4418995):
     dependencies:

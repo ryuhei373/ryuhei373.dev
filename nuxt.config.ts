@@ -13,14 +13,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: {
-        lang: 'ja',
         prefix: 'og: https://ogp.me/ns#',
       },
     },
-    pageTransition: { name: 'page', mode: 'out-in' },
   },
-
-  css: ['~/assets/css/main.css'],
 
   site: {
     url: 'https://ryuhei373.dev',
@@ -28,12 +24,6 @@ export default defineNuxtConfig({
     description:
       '猫2匹と暮らしているWebアプリケーション開発者。HTMLとCSSが好き。',
     defaultLocale: 'ja',
-  },
-
-  colorMode: {
-    preference: 'light',
-    fallback: 'light',
-    classSuffix: '',
   },
 
   content: {
@@ -84,13 +74,6 @@ export default defineNuxtConfig({
   },
 
   vite: {
-    build: {
-      // Vite 8 で CSS の minify が lightningcss になり、既定ターゲットでは
-      // light-dark() が互換変換される。変換後の補助変数は Nuxt UI が
-      // color-scheme を宣言する body にしか付かず、:root で使う
-      // light-dark() が壊れるため、対応ブラウザを対象にして変換を抑止する
-      cssTarget: ['chrome123', 'edge123', 'firefox120', 'safari17.5'],
-    },
     optimizeDeps: {
       include: [
         '@vue/devtools-core',
@@ -105,12 +88,6 @@ export default defineNuxtConfig({
       stylistic: {
         semi: true,
       },
-    },
-  },
-
-  icon: {
-    clientBundle: {
-      scan: true,
     },
   },
 
